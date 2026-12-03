@@ -36,6 +36,8 @@ and learning something new every day.
 
 <a href="https://www.linkedin.com/in/eu-gabriela-leite/"><img src="https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
+<a href="https://gabileite.dev"><img src="https://img.shields.io/badge/Website-2b2b2b?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
+&nbsp;
 <a href="https://github.com/gaabileite"><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
