@@ -41,7 +41,4 @@ and learning something new every day.
 <a href="https://github.com/gaabileite"><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
-
-<img src="assets/footer-mono.svg" width="100%" alt="made with code and coffee" />
-
 </div>
