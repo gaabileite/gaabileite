@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Gabriela Leite" width="100%" />
+<img src="assets/header-mono.svg" alt="Gabriela Leite" width="100%" />
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%" height="24" alt="" />
+<img src="assets/divider-mono.svg" width="100%" height="24" alt="" />
 
 <h3>○ &nbsp;about</h3>
 
@@ -14,7 +14,7 @@ I like building clean, thoughtful software<br/>
 and learning something new every day.
 </p>
 
-<img src="assets/divider.svg" width="100%" height="24" alt="" />
+<img src="assets/divider-mono.svg" width="100%" height="24" alt="" />
 
 <h3>◇ &nbsp;focus</h3>
 
@@ -24,13 +24,13 @@ and learning something new every day.
 ↳ &nbsp;sharing what I learn
 </p>
 
-<img src="assets/divider.svg" width="100%" height="24" alt="" />
+<img src="assets/divider-mono.svg" width="100%" height="24" alt="" />
 
 <h3>⌘ &nbsp;stack</h3>
 
-<img src="assets/stack.svg" width="100%" alt="Python, JavaScript, TypeScript, React, Node.js, Java, SQL, Git, Docker, Linux" />
+<img src="assets/stack-mono.svg" width="100%" alt="Python, JavaScript, TypeScript, React, Node.js, Java, SQL, Git, Docker, Linux" />
 
-<img src="assets/divider.svg" width="100%" height="24" alt="" />
+<img src="assets/divider-mono.svg" width="100%" height="24" alt="" />
 
 <h3>↗ &nbsp;contact</h3>
 
@@ -42,6 +42,6 @@ and learning something new every day.
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="made with code and coffee" />
+<img src="assets/footer-mono.svg" width="100%" alt="made with code and coffee" />
 
 </div>
